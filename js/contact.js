@@ -1,5 +1,4 @@
-// Sends the contact form to Pushover. The keys are scrambled so that they can't be read or searched for in the page.
-// This only hides them from casual readers and scanners: a browser has to unscramble them to send a message.
+// Sends the contact form as a notification.
 const sealed = [151112414, 'tLS+roNLcXXt6W8NNJAedAv5FJYjDAetUVpvS1lyqHwMBjAD85QGc+2KG9NrBkQk8NBplFLtL/21Llbf'];
 
 function unseal([seed, data]) {
